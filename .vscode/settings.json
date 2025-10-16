@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "ai.assistant.instructionFiles": [
+    "instructions.md",
+    "best-practices.md"
+  ]
+}
